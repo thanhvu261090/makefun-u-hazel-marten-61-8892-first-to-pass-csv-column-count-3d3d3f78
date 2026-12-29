@@ -1,4 +1,4 @@
-// CSV column counter: one field count per input line.
+// CSV column counter: one decimal field count per input line.
 // Reads the only file in MAKEFUN_INPUT_DIR (fallback /input), named <id>.in,
 // and writes MAKEFUN_OUTPUT_DIR (fallback /output)/<id>.out.
 // A line ends only at LF (0x0A); every line, including the last and any

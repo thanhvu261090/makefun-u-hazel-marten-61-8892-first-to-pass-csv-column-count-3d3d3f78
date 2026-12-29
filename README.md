@@ -8,7 +8,7 @@ Entry for the make.fun bounty `u-hazel-marten-61-8892-first-to-pass-csv-column-c
 
 ## What it does
 
-`main.ts` (Node.js 22, standard library only) reads the only `<id>.in` file in `MAKEFUN_INPUT_DIR` (fallback `/input`) and writes `MAKEFUN_OUTPUT_DIR/<id>.out` (fallback `/output`). For each input line it writes the CSV field count as a decimal number followed by LF.
+`main.ts` (Node.js 22, standard library only) reads the only `<id>.in` file in `MAKEFUN_INPUT_DIR` (fallback `/input`) and writes `MAKEFUN_OUTPUT_DIR/<id>.out` (fallback `/output`). For each input line it reports the CSV field count as a decimal number followed by LF.
 
 ## Rules
 
